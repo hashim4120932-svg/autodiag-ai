@@ -1,0 +1,18 @@
+{
+  "name": "autodiag-ai-android",
+  "version": "1.8.0",
+  "description": "AutoDiag AI – طبيب السيارات الذكي (مشروع Capacitor لبناء تطبيق Android APK)",
+  "private": true,
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
