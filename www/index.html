@@ -4968,10 +4968,7 @@ function viewLiveData() {
           📄 استيراد تقرير PDF من ThinkDiag+
           <input id="pdfReportInput" type="file" accept=".pdf,.txt,.csv,.html" style="display:none;">
         </label>
-        <label class="btn btn-success btn-sm" style="cursor:pointer;">
-          📄 استيراد تقرير PDF من ThinkDiag+
-          <input id="pdfReportInput" type="file" accept=".pdf,.txt,.csv,.html" style="display:none;">
-        </label>
+
         <span id="bleLog" style="font-size:0.82rem;color:var(--accent);"></span>
       </div>
 
@@ -5490,63 +5487,6 @@ function viewTools() {
         <div style="font-size:0.86rem;margin-top:4px;">${esc(STATE.calcVdrop.advice)}</div>
       </div>
     </div>
-    <div class="card" style="margin-top:16px;">
-      <div class="card-header"><span class="card-title">⚡ مساعد فحص هبوط الجهد (Voltage Drop Assistant)</span></div>
-      <div class="grid-3">
-        <div class="form-group"><label class="form-label">جهد البطارية (V):</label><input id="vdBatt" type="number" step="0.1" class="input ltr" value="${esc(STATE.calcVdrop.batteryVolts)}"></div>
-        <div class="form-group"><label class="form-label">الجهد المقاس على الطرف (V):</label><input id="vdMeas" type="number" step="0.1" class="input ltr" value="${esc(STATE.calcVdrop.measuredVolts)}"></div>
-        <div class="form-group">
-          <label class="form-label">جهة الفحص:</label>
-          <select id="vdSide" class="select">
-            <option value="positive" ${STATE.calcVdrop.side === 'positive' ? 'selected' : ''}>الخط الموجب (+12V Supply)</option>
-            <option value="ground" ${STATE.calcVdrop.side === 'ground' ? 'selected' : ''}>خط الأرضي (Ground Return إلى سالب البطارية)</option>
-          </select>
-        </div>
-      </div>
-      <button id="calcVdropBtn" class="btn btn-primary btn-sm" style="margin-bottom:10px;">تحليل هبوط الجهد</button>
-      <div class="alert alert-${STATE.calcVdrop.severity}" style="margin-bottom:0;">
-        <div><strong>النتيجة:</strong> <span class="mono ltr">ΔV = ${STATE.calcVdrop.drop}V</span> — ${esc(STATE.calcVdrop.status)}</div>
-        <div style="font-size:0.86rem;margin-top:4px;">${esc(STATE.calcVdrop.advice)}</div>
-      </div>
-    </div>
-    <div class="card" style="margin-top:16px;">
-      <div class="card-header"><span class="card-title">⚡ مساعد فحص هبوط الجهد (Voltage Drop Assistant)</span></div>
-      <div class="grid-3">
-        <div class="form-group"><label class="form-label">جهد البطارية (V):</label><input id="vdBatt" type="number" step="0.1" class="input ltr" value="${esc(STATE.calcVdrop.batteryVolts)}"></div>
-        <div class="form-group"><label class="form-label">الجهد المقاس على الطرف (V):</label><input id="vdMeas" type="number" step="0.1" class="input ltr" value="${esc(STATE.calcVdrop.measuredVolts)}"></div>
-        <div class="form-group">
-          <label class="form-label">جهة الفحص:</label>
-          <select id="vdSide" class="select">
-            <option value="positive" ${STATE.calcVdrop.side === 'positive' ? 'selected' : ''}>الخط الموجب (+12V Supply)</option>
-            <option value="ground" ${STATE.calcVdrop.side === 'ground' ? 'selected' : ''}>خط الأرضي (Ground Return إلى سالب البطارية)</option>
-          </select>
-        </div>
-      </div>
-      <button id="calcVdropBtn" class="btn btn-primary btn-sm" style="margin-bottom:10px;">تحليل هبوط الجهد</button>
-      <div class="alert alert-${STATE.calcVdrop.severity}" style="margin-bottom:0;">
-        <div><strong>النتيجة:</strong> <span class="mono ltr">ΔV = ${STATE.calcVdrop.drop}V</span> — ${esc(STATE.calcVdrop.status)}</div>
-        <div style="font-size:0.86rem;margin-top:4px;">${esc(STATE.calcVdrop.advice)}</div>
-      </div>
-    </div>
-    <div class="card" style="margin-top:16px;">
-      <div class="card-header"><span class="card-title">⚡ مساعد فحص هبوط الجهد (Voltage Drop Assistant)</span></div>
-      <div class="grid-3">
-        <div class="form-group"><label class="form-label">جهد البطارية (V):</label><input id="vdBatt" type="number" step="0.1" class="input ltr" value="${esc(STATE.calcVdrop.batteryVolts)}"></div>
-        <div class="form-group"><label class="form-label">الجهد المقاس على الطرف (V):</label><input id="vdMeas" type="number" step="0.1" class="input ltr" value="${esc(STATE.calcVdrop.measuredVolts)}"></div>
-        <div class="form-group">
-          <label class="form-label">جهة الفحص:</label>
-          <select id="vdSide" class="select">
-            <option value="positive" ${STATE.calcVdrop.side === 'positive' ? 'selected' : ''}>الخط الموجب (+12V Supply)</option>
-            <option value="ground" ${STATE.calcVdrop.side === 'ground' ? 'selected' : ''}>خط الأرضي (Ground Return إلى سالب البطارية)</option>
-          </select>
-        </div>
-      </div>
-      <button id="calcVdropBtn" class="btn btn-primary btn-sm" style="margin-bottom:10px;">تحليل هبوط الجهد</button>
-      <div class="alert alert-${STATE.calcVdrop.severity}" style="margin-bottom:0;">
-        <div><strong>النتيجة:</strong> <span class="mono ltr">ΔV = ${STATE.calcVdrop.drop}V</span> — ${esc(STATE.calcVdrop.status)}</div>
-        <div style="font-size:0.86rem;margin-top:4px;">${esc(STATE.calcVdrop.advice)}</div>
-      </div>
-    </div>
   `;
 }
 
@@ -5559,30 +5499,9 @@ function bindTools() {
     );
     renderMain();
   });
-  document.getElementById('calcVdropBtn')?.addEventListener('click', () => {
-    STATE.calcVdrop = calculateVoltageDrop(
-      document.getElementById('vdBatt').value,
-      document.getElementById('vdMeas').value,
-      document.getElementById('vdSide').value
-    );
-    renderMain();
-  });
-  document.getElementById('calcVdropBtn')?.addEventListener('click', () => {
-    STATE.calcVdrop = calculateVoltageDrop(
-      document.getElementById('vdBatt').value,
-      document.getElementById('vdMeas').value,
-      document.getElementById('vdSide').value
-    );
-    renderMain();
-  });
-  document.getElementById('calcVdropBtn')?.addEventListener('click', () => {
-    STATE.calcVdrop = calculateVoltageDrop(
-      document.getElementById('vdBatt').value,
-      document.getElementById('vdMeas').value,
-      document.getElementById('vdSide').value
-    );
-    renderMain();
-  });
+
+
+
   document.getElementById('calcWireBtn')?.addEventListener('click', () => {
     STATE.calcWire = calculateWireAndFuse(
       document.getElementById('cwAmps').value,
@@ -5622,9 +5541,9 @@ function viewWorkshop() {
             <button id="printPdfBtn" class="btn btn-primary btn-sm">🖨️ طباعة / حفظ كـ PDF</button>
             <button id="dlHtmlReportBtn" class="btn btn-secondary btn-sm">⬇️ تنزيل التقرير HTML</button>
             <button id="shareWaReportBtn" class="btn btn-success btn-sm">📲 مشاركة عبر واتساب</button>
-            <button id="shareWaReportBtn" class="btn btn-success btn-sm">📲 مشاركة عبر واتساب</button>
-            <button id="shareWaReportBtn" class="btn btn-success btn-sm">📲 مشاركة عبر واتساب</button>
-            <button id="shareWaReportBtn" class="btn btn-success btn-sm">📲 مشاركة عبر واتساب</button>
+
+
+
             <button id="closeReportBtn" class="btn btn-danger btn-sm">إغلاق المعاينة</button>
           </div>
         </div>
@@ -5655,6 +5574,7 @@ function viewWorkshop() {
           <div class="form-group"><label class="form-label">أجور اليد:</label><input id="w_lcost" type="number" class="input ltr" value="0"></div>
         </div>
         <button id="saveWorkshopBtn" class="btn btn-primary" style="width:100%;">💾 حفظ في سجل الورشة</button>
+        <button id="shareCurrentFormWaBtn" class="btn btn-success" style="width:100%;margin-top:8px;">📲 مشاركة بيانات الفحص الحالية عبر واتساب</button>
       </div>
 
       <div style="display:flex;flex-direction:column;gap:16px;">
@@ -5733,28 +5653,7 @@ function viewWorkshop() {
         <div class="form-group"><label class="form-label">التوصية النهائية للفاحص:</label><textarea id="ppi_summary" class="textarea" placeholder="مثال: السيارة سليمة ميكانيكياً وكهربائياً مع ملاحظة ضعف بسيط في البطارية...">${esc(STATE.ppiMeta.summary)}</textarea></div>
         <button id="buildPpiReportBtn" class="btn btn-success">📄 إصدار تقرير فحص ما قبل الشراء</button>
       ` : '<p style="font-size:0.86rem;color:var(--text-secondary);margin:0;">أداة لفحص السيارات قبل الشراء (الكمبيوتر، التلاعب بالعداد، المحرك، القير، التكييف، والهايبرد) وإصدار تقرير مطبوع باسم ورشتك.</p>'}
-    </div>
-
-    ${STATE.ppiReportHtml ? `
-      <div class="card" style="margin-bottom:18px;">
-        <div class="card-header no-print">
-          <span class="card-title">🔍 معاينة تقرير فحص ما قبل الشراء</span>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button id="printPpiBtn" class="btn btn-primary btn-sm">🖨️ طباعة / حفظ PDF</button>
-            <button id="shareWaPpiBtn" class="btn btn-success btn-sm">📲 مشاركة عبر واتساب</button>
-            <button id="closePpiReportBtn" class="btn btn-danger btn-sm">إغلاق</button>
-          </div>
-        </div>
-        ${STATE.ppiReportHtml}
-      </div>
-    ` : ''}
-
-    <div class="card no-print" style="margin-bottom:18px;">
-      <div class="card-header">
-        <span class="card-title">🔍 بطاقة فحص ما قبل الشراء (25 نقطة فحص احترافية)</span>
-        <button id="togglePpiBtn" class="btn btn-primary btn-sm">${STATE.showPpiPanel ? 'إخفاء القائمة' : 'فتح قائمة الفحص (25 نقطة)'}</button>
-      </div>
-      ${STATE.showPpiPanel ? `
+    </div>${STATE.showPpiPanel ? `
         <div class="grid-3" style="margin-bottom:12px;">
           <div class="form-group"><label class="form-label">السيارة والموديل:</label><input id="ppi_vehicle" class="input" value="${esc(STATE.ppiMeta.vehicle)}" placeholder="مثال: Toyota Camry 2019"></div>
           <div class="form-group"><label class="form-label">رقم الهيكل VIN:</label><input id="ppi_vin" class="input ltr mono" value="${esc(STATE.ppiMeta.vin)}"></div>
@@ -5783,28 +5682,7 @@ function viewWorkshop() {
         <div class="form-group"><label class="form-label">التوصية النهائية للفاحص:</label><textarea id="ppi_summary" class="textarea" placeholder="مثال: السيارة سليمة ميكانيكياً وكهربائياً مع ملاحظة ضعف بسيط في البطارية...">${esc(STATE.ppiMeta.summary)}</textarea></div>
         <button id="buildPpiReportBtn" class="btn btn-success">📄 إصدار تقرير فحص ما قبل الشراء</button>
       ` : '<p style="font-size:0.86rem;color:var(--text-secondary);margin:0;">أداة لفحص السيارات قبل الشراء (الكمبيوتر، التلاعب بالعداد، المحرك، القير، التكييف، والهايبرد) وإصدار تقرير مطبوع باسم ورشتك.</p>'}
-    </div>
-
-    ${STATE.ppiReportHtml ? `
-      <div class="card" style="margin-bottom:18px;">
-        <div class="card-header no-print">
-          <span class="card-title">🔍 معاينة تقرير فحص ما قبل الشراء</span>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button id="printPpiBtn" class="btn btn-primary btn-sm">🖨️ طباعة / حفظ PDF</button>
-            <button id="shareWaPpiBtn" class="btn btn-success btn-sm">📲 مشاركة عبر واتساب</button>
-            <button id="closePpiReportBtn" class="btn btn-danger btn-sm">إغلاق</button>
-          </div>
-        </div>
-        ${STATE.ppiReportHtml}
-      </div>
-    ` : ''}
-
-    <div class="card no-print" style="margin-bottom:18px;">
-      <div class="card-header">
-        <span class="card-title">🔍 بطاقة فحص ما قبل الشراء (25 نقطة فحص احترافية)</span>
-        <button id="togglePpiBtn" class="btn btn-primary btn-sm">${STATE.showPpiPanel ? 'إخفاء القائمة' : 'فتح قائمة الفحص (25 نقطة)'}</button>
-      </div>
-      ${STATE.showPpiPanel ? `
+    </div>${STATE.showPpiPanel ? `
         <div class="grid-3" style="margin-bottom:12px;">
           <div class="form-group"><label class="form-label">السيارة والموديل:</label><input id="ppi_vehicle" class="input" value="${esc(STATE.ppiMeta.vehicle)}" placeholder="مثال: Toyota Camry 2019"></div>
           <div class="form-group"><label class="form-label">رقم الهيكل VIN:</label><input id="ppi_vin" class="input ltr mono" value="${esc(STATE.ppiMeta.vin)}"></div>
@@ -5833,28 +5711,7 @@ function viewWorkshop() {
         <div class="form-group"><label class="form-label">التوصية النهائية للفاحص:</label><textarea id="ppi_summary" class="textarea" placeholder="مثال: السيارة سليمة ميكانيكياً وكهربائياً مع ملاحظة ضعف بسيط في البطارية...">${esc(STATE.ppiMeta.summary)}</textarea></div>
         <button id="buildPpiReportBtn" class="btn btn-success">📄 إصدار تقرير فحص ما قبل الشراء</button>
       ` : '<p style="font-size:0.86rem;color:var(--text-secondary);margin:0;">أداة لفحص السيارات قبل الشراء (الكمبيوتر، التلاعب بالعداد، المحرك، القير، التكييف، والهايبرد) وإصدار تقرير مطبوع باسم ورشتك.</p>'}
-    </div>
-
-    ${STATE.ppiReportHtml ? `
-      <div class="card" style="margin-bottom:18px;">
-        <div class="card-header no-print">
-          <span class="card-title">🔍 معاينة تقرير فحص ما قبل الشراء</span>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button id="printPpiBtn" class="btn btn-primary btn-sm">🖨️ طباعة / حفظ PDF</button>
-            <button id="shareWaPpiBtn" class="btn btn-success btn-sm">📲 مشاركة عبر واتساب</button>
-            <button id="closePpiReportBtn" class="btn btn-danger btn-sm">إغلاق</button>
-          </div>
-        </div>
-        ${STATE.ppiReportHtml}
-      </div>
-    ` : ''}
-
-    <div class="card no-print" style="margin-bottom:18px;">
-      <div class="card-header">
-        <span class="card-title">🔍 بطاقة فحص ما قبل الشراء (25 نقطة فحص احترافية)</span>
-        <button id="togglePpiBtn" class="btn btn-primary btn-sm">${STATE.showPpiPanel ? 'إخفاء القائمة' : 'فتح قائمة الفحص (25 نقطة)'}</button>
-      </div>
-      ${STATE.showPpiPanel ? `
+    </div>${STATE.showPpiPanel ? `
         <div class="grid-3" style="margin-bottom:12px;">
           <div class="form-group"><label class="form-label">السيارة والموديل:</label><input id="ppi_vehicle" class="input" value="${esc(STATE.ppiMeta.vehicle)}" placeholder="مثال: Toyota Camry 2019"></div>
           <div class="form-group"><label class="form-label">رقم الهيكل VIN:</label><input id="ppi_vin" class="input ltr mono" value="${esc(STATE.ppiMeta.vin)}"></div>
@@ -5921,7 +5778,7 @@ function viewWorkshop() {
                   <td class="ltr">${Number(r.partsCost || 0) + Number(r.laborCost || 0)}</td>
                   <td>
                     <div style="display:flex;gap:6px;flex-wrap:wrap;">
-                      <button class="btn btn-secondary btn-sm" data-editrec="${r.id}">تعديل</button><button class="btn btn-primary btn-sm" data-report="${r.id}">تقرير PDF</button><button class="btn btn-success btn-sm" data-wa="${r.id}">📲 واتساب</button><button class="btn btn-success btn-sm" data-wa="${r.id}">📲 واتساب</button><button class="btn btn-success btn-sm" data-wa="${r.id}">📲 واتساب</button><button class="btn btn-success btn-sm" data-wa="${r.id}">📲 واتساب</button>
+                      <button class="btn btn-secondary btn-sm" data-editrec="${r.id}">تعديل</button><button class="btn btn-primary btn-sm" data-report="${r.id}">تقرير PDF</button><button class="btn btn-success btn-sm" data-wa="${r.id}">📲 واتساب</button>
                       <button class="btn btn-danger btn-sm" data-delrec="${r.id}">حذف</button>
                     </div>
                   </td>
@@ -6070,217 +5927,16 @@ function bindWorkshop() {
     reader.readAsDataURL(file);
   });
 
-  document.getElementById('shareWaReportBtn')?.addEventListener('click', () => {
-    const r = STATE.reportData;
-    if (!r) return;
-    const txt = `تقرير فحص السيارة — ${STATE.settings.workshopName || 'AutoDiag AI'}\nالعميل: ${r.customerName}\nالسيارة: ${r.vehicleMake} ${r.vehicleModel}\nVIN: ${r.vin || '-'}\nالأكواد: ${r.dtcs || 'لا يوجد'}\nالتشخيص: ${r.diagnosis || '-'}\nالتكلفة الإجمالية: ${Number(r.partsCost || 0) + Number(r.laborCost || 0)}`;
+  document.getElementById('shareCurrentFormWaBtn')?.addEventListener('click', () => {
+    const cname = document.getElementById('w_cname')?.value.trim() || 'عميل';
+    const make = document.getElementById('w_make')?.value.trim() || '';
+    const model = document.getElementById('w_model')?.value.trim() || '';
+    const vin = document.getElementById('w_vin')?.value.trim().toUpperCase() || '-';
+    const dtcs = document.getElementById('w_dtc')?.value.trim().toUpperCase() || 'لا يوجد';
+    const diag = document.getElementById('w_diag')?.value.trim() || '-';
+    const total = Number(document.getElementById('w_pcost')?.value || 0) + Number(document.getElementById('w_lcost')?.value || 0);
+    const txt = `تقرير فحص السيارة — ${STATE.settings.workshopName || 'AutoDiag AI'}\nالعميل: ${cname}\nالسيارة: ${make} ${model}\nVIN: ${vin}\nالأكواد: ${dtcs}\nالتشخيص: ${diag}\nالتكلفة الإجمالية: ${total}`;
     shareTextToWhatsApp(txt);
-  });
-
-  document.querySelectorAll('[data-wa]').forEach(btn => {
-    btn.onclick = () => {
-      const r = STATE.records.find(x => x.id === btn.dataset.wa);
-      if (!r) return;
-      const txt = `تقرير فحص السيارة — ${STATE.settings.workshopName || 'AutoDiag AI'}\nالعميل: ${r.customerName}\nالسيارة: ${r.vehicleMake} ${r.vehicleModel}\nVIN: ${r.vin || '-'}\nالأكواد: ${r.dtcs || 'لا يوجد'}\nالتشخيص: ${r.diagnosis || '-'}\nالإجمالي: ${Number(r.partsCost || 0) + Number(r.laborCost || 0)}`;
-      shareTextToWhatsApp(txt);
-    };
-  });
-
-  document.getElementById('togglePpiBtn')?.addEventListener('click', () => {
-    STATE.showPpiPanel = !STATE.showPpiPanel;
-    renderMain();
-  });
-
-  document.querySelectorAll('[data-ppi-idx]').forEach(btn => {
-    btn.onclick = () => {
-      const idx = Number(btn.dataset.ppiIdx);
-      if (STATE.ppiItems[idx]) STATE.ppiItems[idx].status = btn.dataset.ppiSt;
-      STATE.ppiMeta = {
-        vehicle: document.getElementById('ppi_vehicle')?.value || STATE.ppiMeta.vehicle,
-        vin: document.getElementById('ppi_vin')?.value || STATE.ppiMeta.vin,
-        buyer: document.getElementById('ppi_buyer')?.value || STATE.ppiMeta.buyer,
-        summary: document.getElementById('ppi_summary')?.value || STATE.ppiMeta.summary
-      };
-      renderMain();
-    };
-  });
-
-  document.getElementById('buildPpiReportBtn')?.addEventListener('click', () => {
-    STATE.ppiMeta = {
-      vehicle: document.getElementById('ppi_vehicle')?.value || '',
-      vin: (document.getElementById('ppi_vin')?.value || '').toUpperCase(),
-      buyer: document.getElementById('ppi_buyer')?.value || '',
-      summary: document.getElementById('ppi_summary')?.value || ''
-    };
-    STATE.ppiReportHtml = buildPrePurchaseReportHTML({ ...STATE.ppiMeta, items: STATE.ppiItems }, STATE.settings);
-    renderMain();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-
-  document.getElementById('printPpiBtn')?.addEventListener('click', () => window.print());
-  document.getElementById('shareWaPpiBtn')?.addEventListener('click', () => {
-    const pass = STATE.ppiItems.filter(i => i.status === 'pass').length;
-    const warn = STATE.ppiItems.filter(i => i.status === 'warn').length;
-    const fail = STATE.ppiItems.filter(i => i.status === 'fail').length;
-    const txt = `تقرير فحص ما قبل الشراء — ${STATE.settings.workshopName || 'AutoDiag AI'}\nالسيارة: ${STATE.ppiMeta.vehicle || '-'}\nVIN: ${STATE.ppiMeta.vin || '-'}\nالنتيجة: سليم ${pass} | ملاحظات ${warn} | أعطال ${fail}\nالتوصية: ${STATE.ppiMeta.summary || '-'}`;
-    shareTextToWhatsApp(txt, 'تقرير فحص ما قبل الشراء');
-  });
-  document.getElementById('closePpiReportBtn')?.addEventListener('click', () => {
-    STATE.ppiReportHtml = null;
-    renderMain();
-  });
-
-  document.getElementById('s_logoInput')?.addEventListener('change', (e) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = async (ev) => {
-      STATE.settings = await WorkshopDB.saveWorkshopSettings({ ...STATE.settings, workshopLogo: ev.target.result });
-      alert('تم حفظ شعار الورشة بنجاح!');
-    };
-    reader.readAsDataURL(file);
-  });
-
-  document.getElementById('shareWaReportBtn')?.addEventListener('click', () => {
-    const r = STATE.reportData;
-    if (!r) return;
-    const txt = `تقرير فحص السيارة — ${STATE.settings.workshopName || 'AutoDiag AI'}\nالعميل: ${r.customerName}\nالسيارة: ${r.vehicleMake} ${r.vehicleModel}\nVIN: ${r.vin || '-'}\nالأكواد: ${r.dtcs || 'لا يوجد'}\nالتشخيص: ${r.diagnosis || '-'}\nالتكلفة الإجمالية: ${Number(r.partsCost || 0) + Number(r.laborCost || 0)}`;
-    shareTextToWhatsApp(txt);
-  });
-
-  document.querySelectorAll('[data-wa]').forEach(btn => {
-    btn.onclick = () => {
-      const r = STATE.records.find(x => x.id === btn.dataset.wa);
-      if (!r) return;
-      const txt = `تقرير فحص السيارة — ${STATE.settings.workshopName || 'AutoDiag AI'}\nالعميل: ${r.customerName}\nالسيارة: ${r.vehicleMake} ${r.vehicleModel}\nVIN: ${r.vin || '-'}\nالأكواد: ${r.dtcs || 'لا يوجد'}\nالتشخيص: ${r.diagnosis || '-'}\nالإجمالي: ${Number(r.partsCost || 0) + Number(r.laborCost || 0)}`;
-      shareTextToWhatsApp(txt);
-    };
-  });
-
-  document.getElementById('togglePpiBtn')?.addEventListener('click', () => {
-    STATE.showPpiPanel = !STATE.showPpiPanel;
-    renderMain();
-  });
-
-  document.querySelectorAll('[data-ppi-idx]').forEach(btn => {
-    btn.onclick = () => {
-      const idx = Number(btn.dataset.ppiIdx);
-      if (STATE.ppiItems[idx]) STATE.ppiItems[idx].status = btn.dataset.ppiSt;
-      STATE.ppiMeta = {
-        vehicle: document.getElementById('ppi_vehicle')?.value || STATE.ppiMeta.vehicle,
-        vin: document.getElementById('ppi_vin')?.value || STATE.ppiMeta.vin,
-        buyer: document.getElementById('ppi_buyer')?.value || STATE.ppiMeta.buyer,
-        summary: document.getElementById('ppi_summary')?.value || STATE.ppiMeta.summary
-      };
-      renderMain();
-    };
-  });
-
-  document.getElementById('buildPpiReportBtn')?.addEventListener('click', () => {
-    STATE.ppiMeta = {
-      vehicle: document.getElementById('ppi_vehicle')?.value || '',
-      vin: (document.getElementById('ppi_vin')?.value || '').toUpperCase(),
-      buyer: document.getElementById('ppi_buyer')?.value || '',
-      summary: document.getElementById('ppi_summary')?.value || ''
-    };
-    STATE.ppiReportHtml = buildPrePurchaseReportHTML({ ...STATE.ppiMeta, items: STATE.ppiItems }, STATE.settings);
-    renderMain();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-
-  document.getElementById('printPpiBtn')?.addEventListener('click', () => window.print());
-  document.getElementById('shareWaPpiBtn')?.addEventListener('click', () => {
-    const pass = STATE.ppiItems.filter(i => i.status === 'pass').length;
-    const warn = STATE.ppiItems.filter(i => i.status === 'warn').length;
-    const fail = STATE.ppiItems.filter(i => i.status === 'fail').length;
-    const txt = `تقرير فحص ما قبل الشراء — ${STATE.settings.workshopName || 'AutoDiag AI'}\nالسيارة: ${STATE.ppiMeta.vehicle || '-'}\nVIN: ${STATE.ppiMeta.vin || '-'}\nالنتيجة: سليم ${pass} | ملاحظات ${warn} | أعطال ${fail}\nالتوصية: ${STATE.ppiMeta.summary || '-'}`;
-    shareTextToWhatsApp(txt, 'تقرير فحص ما قبل الشراء');
-  });
-  document.getElementById('closePpiReportBtn')?.addEventListener('click', () => {
-    STATE.ppiReportHtml = null;
-    renderMain();
-  });
-
-  document.getElementById('s_logoInput')?.addEventListener('change', (e) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = async (ev) => {
-      STATE.settings = await WorkshopDB.saveWorkshopSettings({ ...STATE.settings, workshopLogo: ev.target.result });
-      alert('تم حفظ شعار الورشة بنجاح!');
-    };
-    reader.readAsDataURL(file);
-  });
-
-  document.getElementById('shareWaReportBtn')?.addEventListener('click', () => {
-    const r = STATE.reportData;
-    if (!r) return;
-    const txt = `تقرير فحص السيارة — ${STATE.settings.workshopName || 'AutoDiag AI'}\nالعميل: ${r.customerName}\nالسيارة: ${r.vehicleMake} ${r.vehicleModel}\nVIN: ${r.vin || '-'}\nالأكواد: ${r.dtcs || 'لا يوجد'}\nالتشخيص: ${r.diagnosis || '-'}\nالتكلفة الإجمالية: ${Number(r.partsCost || 0) + Number(r.laborCost || 0)}`;
-    shareTextToWhatsApp(txt);
-  });
-
-  document.querySelectorAll('[data-wa]').forEach(btn => {
-    btn.onclick = () => {
-      const r = STATE.records.find(x => x.id === btn.dataset.wa);
-      if (!r) return;
-      const txt = `تقرير فحص السيارة — ${STATE.settings.workshopName || 'AutoDiag AI'}\nالعميل: ${r.customerName}\nالسيارة: ${r.vehicleMake} ${r.vehicleModel}\nVIN: ${r.vin || '-'}\nالأكواد: ${r.dtcs || 'لا يوجد'}\nالتشخيص: ${r.diagnosis || '-'}\nالإجمالي: ${Number(r.partsCost || 0) + Number(r.laborCost || 0)}`;
-      shareTextToWhatsApp(txt);
-    };
-  });
-
-  document.getElementById('togglePpiBtn')?.addEventListener('click', () => {
-    STATE.showPpiPanel = !STATE.showPpiPanel;
-    renderMain();
-  });
-
-  document.querySelectorAll('[data-ppi-idx]').forEach(btn => {
-    btn.onclick = () => {
-      const idx = Number(btn.dataset.ppiIdx);
-      if (STATE.ppiItems[idx]) STATE.ppiItems[idx].status = btn.dataset.ppiSt;
-      STATE.ppiMeta = {
-        vehicle: document.getElementById('ppi_vehicle')?.value || STATE.ppiMeta.vehicle,
-        vin: document.getElementById('ppi_vin')?.value || STATE.ppiMeta.vin,
-        buyer: document.getElementById('ppi_buyer')?.value || STATE.ppiMeta.buyer,
-        summary: document.getElementById('ppi_summary')?.value || STATE.ppiMeta.summary
-      };
-      renderMain();
-    };
-  });
-
-  document.getElementById('buildPpiReportBtn')?.addEventListener('click', () => {
-    STATE.ppiMeta = {
-      vehicle: document.getElementById('ppi_vehicle')?.value || '',
-      vin: (document.getElementById('ppi_vin')?.value || '').toUpperCase(),
-      buyer: document.getElementById('ppi_buyer')?.value || '',
-      summary: document.getElementById('ppi_summary')?.value || ''
-    };
-    STATE.ppiReportHtml = buildPrePurchaseReportHTML({ ...STATE.ppiMeta, items: STATE.ppiItems }, STATE.settings);
-    renderMain();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-
-  document.getElementById('printPpiBtn')?.addEventListener('click', () => window.print());
-  document.getElementById('shareWaPpiBtn')?.addEventListener('click', () => {
-    const pass = STATE.ppiItems.filter(i => i.status === 'pass').length;
-    const warn = STATE.ppiItems.filter(i => i.status === 'warn').length;
-    const fail = STATE.ppiItems.filter(i => i.status === 'fail').length;
-    const txt = `تقرير فحص ما قبل الشراء — ${STATE.settings.workshopName || 'AutoDiag AI'}\nالسيارة: ${STATE.ppiMeta.vehicle || '-'}\nVIN: ${STATE.ppiMeta.vin || '-'}\nالنتيجة: سليم ${pass} | ملاحظات ${warn} | أعطال ${fail}\nالتوصية: ${STATE.ppiMeta.summary || '-'}`;
-    shareTextToWhatsApp(txt, 'تقرير فحص ما قبل الشراء');
-  });
-  document.getElementById('closePpiReportBtn')?.addEventListener('click', () => {
-    STATE.ppiReportHtml = null;
-    renderMain();
-  });
-
-  document.getElementById('s_logoInput')?.addEventListener('change', (e) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = async (ev) => {
-      STATE.settings = await WorkshopDB.saveWorkshopSettings({ ...STATE.settings, workshopLogo: ev.target.result });
-      alert('تم حفظ شعار الورشة بنجاح!');
-    };
-    reader.readAsDataURL(file);
   });
 
   document.getElementById('shareWaReportBtn')?.addEventListener('click', () => {
